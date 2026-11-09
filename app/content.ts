@@ -1,6 +1,6 @@
-export const phone = "07307 053986";
-export const call = "tel:07307053986";
-export const whatsapp = "https://wa.me/447307053986";
+export const phone = "07448 393654";
+export const call = "tel:+447448393654";
+export const whatsapp = "https://wa.me/447448393654";
 export const email = "Kinghoms19@gmail.com";
 export const address = "Church Street, Sheffield S1 2GL, UK";
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://layan-recovery.vercel.app";

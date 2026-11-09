@@ -22,7 +22,7 @@ const steps = [
 
 const homeFaqs = [
   ["What areas do you cover?", "We’re based in Sheffield and take enquiries from nearby areas. Share your postcode or location pin so we can confirm coverage."],
-  ["How do I get a quote?", "Call 07307 053986 with the vehicle details, pickup location and destination if known. You can also send the details on WhatsApp."],
+  ["How do I get a quote?", `Call ${phone} with the vehicle details, pickup location and destination if known. You can also send the details on WhatsApp.`],
   ["Can you take my car to a garage I choose?", "Yes, where suitable. Give us the garage address and let us know how the vehicle will be handed over."],
   ["What should I tell you when I break down?", "Share your location, the vehicle make and model, what happened and whether the vehicle can roll or steer."],
   ["Can you move a vehicle over a longer distance?", "Yes. Give us both postcodes and any access limits so we can check the journey before confirming the job."],

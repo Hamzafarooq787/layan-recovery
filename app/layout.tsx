@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Header, Footer, FloatingContacts } from "./site";
+import { phone } from "./content";
 import "./globals.css";
 
 export const viewport: Viewport = {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://layan-recovery.vercel.app"),
   icons: { icon: [{ url: "/favicon.ico", sizes: "16x16 32x32 48x48" }, { url: "/icon.png", type: "image/png", sizes: "512x512" }], apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }] },
   title: "Car Recovery & Towing in Sheffield | Layan Recovery",
-  description: "Layan Recovery provides vehicle towing, breakdown recovery, jump starts and roadside assistance in Sheffield. Call 07307 053986.",
+  description: `Layan Recovery provides vehicle towing, breakdown recovery, jump starts and roadside assistance in Sheffield. Call ${phone}.`,
   twitter: { card: "summary_large_image", title: "Layan Recovery | Sheffield Roadside Help", images: ["https://layan-recovery.vercel.app/og-image-v2.jpg"] },
   openGraph: {
     title: "Layan Recovery | Sheffield Roadside Help",

@@ -7,7 +7,7 @@ import { QuoteForm } from "../site";
 
 export const metadata: Metadata = {
   title: "Contact Us & Request a Quote | Layan Recovery Sheffield",
-  description: "Call Layan Recovery on 07307 053986 or use our WhatsApp form to request a recovery or roadside service quote in Sheffield.",
+  description: `Call Layan Recovery on ${phone} or use our WhatsApp form to request a recovery or roadside service quote in Sheffield.`,
 };
 
 const options = [
