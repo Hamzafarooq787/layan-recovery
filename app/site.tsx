@@ -79,7 +79,7 @@ export function Footer() {
 
 export function FloatingContacts() {
   return <div className="floating-contacts">
-    <a className="bg-primary" href={call} aria-label="Call Layan Recovery"><Phone size={22} /></a>
+    <a className="bg-[#dc2626]" href={call} aria-label="Call Layan Recovery"><Phone size={22} /></a>
     <a className="bg-[#147942]" href={chat} aria-label="Chat on WhatsApp"><WhatsAppIcon /></a>
   </div>;
 }
